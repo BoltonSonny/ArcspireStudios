@@ -1,5 +1,5 @@
 /* Arcspire Studios — global styles */
-:root{--black:#020403;--surface:#111214;--surface-2:#17191c;--white:#fff;--muted:#a4a8ad;--blue:#38A9F5;--line:#282b30;--font-body:"DM Sans",Arial,sans-serif;--font-display:"Manrope","DM Sans",Arial,sans-serif;--max:1160px}
+:root{--black:#232323;--surface:#111214;--surface-2:#17191c;--white:#fff;--muted:#a4a8ad;--blue:#38A9F5;--line:#282b30;--font-body:"DM Sans",Arial,sans-serif;--font-display:"Manrope","DM Sans",Arial,sans-serif;--max:1160px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--black);color:var(--white);font-family:var(--font-body);line-height:1.65;-webkit-font-smoothing:antialiased}
