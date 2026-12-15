@@ -1,5 +1,5 @@
 /* Arcspire Studios — global styles */
-:root{--black:#232323;--surface:#111214;--surface-2:#232323;--white:#fff;--muted:#a4a8ad;--blue:#38A9F5;--line:#282b30;--font-body:"DM Sans",Arial,sans-serif;--font-display:"Manrope","DM Sans",Arial,sans-serif;--max:1160px}
+:root{--black:#36454F;--surface:#111214;--surface-2:#232323;--white:#fff;--muted:#a4a8ad;--blue:#38A9F5;--line:#282b30;--font-body:"DM Sans",Arial,sans-serif;--font-display:"Manrope","DM Sans",Arial,sans-serif;--max:1160px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--black);color:var(--white);font-family:var(--font-body);line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -9,7 +9,7 @@ button{font:inherit}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .skip-link{position:absolute;left:-999px;top:12px;background:var(--blue);color:var(--black);padding:10px 16px;z-index:100}
 .skip-link:focus{left:12px}
-.site-header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(211,211,211,1);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav-wrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}
 .brand{display:inline-flex;align-items:center;flex-shrink:0;line-height:0}
 .brand-logo{display:block;width:72px;height:72px;object-fit:contain}
